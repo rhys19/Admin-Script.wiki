@@ -1,9 +1,8 @@
 # 1.
-Copy and paste the following into your server.conf
+Copy and paste the following into your server.cfg
 
 **add_ace group.admin AdminScript allow	                         # allow all commands for Admin Script admins** <br>
-**add_ace group.admin AdminScript.cmds allow 			 # allow all commands for Admin Script moderators**<br>
-**add_ace group.moderator AdminScript allow		         # Allows all commands Admin Script Perms for moderators**<br>
+<br>
 add_ace group.moderator AdminScript.cmds deny		         # disallow Admin Script Perms for moderators**<br>
 <br>
  **add_principal identifier.steam:HEX-ID-HERE group.admin**
