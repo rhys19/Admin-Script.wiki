@@ -9,7 +9,7 @@ add_ace group.moderator AdminScript.cmds deny		         # disallow Admin Script 
  **add_principal identifier.steam:HEX-ID-HERE group.admin**
 
 # 2.
-After pasting into your server.conf, replace 'HEX-ID-HERE' with your / a steam hex code. It should look something like this: _11000010ACRC49G_
+After pasting into your server.conf, replace 'HEX-ID-HERE' with your / a steam hex code. It should look something like this: __11000010cd46173__
 
 _To get your Hex Value look below_
 
