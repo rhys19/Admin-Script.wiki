@@ -27,10 +27,10 @@ Follow the steps carefully
 5. Paste the URL of your profile in the "INPUT" Box
 6. Click Lookup
 7. Copy the SteamID64 (Clipboard on the right)
-8. Open the Decimal to Hex Converter http://www.binaryhexconverter.com/deci ... -converter
-9. Paste your SteamID64 in the "Decimal Value" Box
-10. Click Convert
-11. Copy the Hexadecimal Value and paste in server.conf
+8. Open the Vacbanned site https://vacbanned.com/
+9. Paste your SteamID64 in the "search" Box
+10. Click the search button or press enter
+11. Copy the Steam3 ID (64bit)	Hex Value and paste in server.conf
 
 In the unlikely hood that you get " 1100001000056BA " Then you have done something incorrectly. 
 If unsuccessful, re-attempt the steps.
