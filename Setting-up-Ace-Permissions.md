@@ -1,11 +1,15 @@
 # 1.
 Copy and paste the following into your server.cfg
 
-**add_ace group.admin AdminScript allow	                         # allow all commands for Admin Script admins** <br>
+**add_ace group.admin command.startadmin allow # Allow admins to start the admin**
+**add_ace group.admin command.stopadmin allow # Allow admins to stop the admin**
 <br>
-add_ace group.moderator AdminScript.cmds deny		         # disallow Admin Script Perms for moderators**<br>
 <br>
- **add_principal identifier.steam:HEX-ID-HERE group.admin**
+**add_ace group.moderator command.startadmin deny # Deny Moderators to start the admin**
+**add_ace group.moderator command.stopadmin deny # Deny Moderators to stop the admin**
+<br>
+<br>
+**add_principal identifier.steam:HEX-ID-HERE group.admin**
 
 # 2.
 After pasting into your server.conf, replace 'HEX-ID-HERE' with your / a steam hex code. It should look something like this: __11000010cd46173__
